@@ -1,0 +1,51 @@
+/* src/pages/CreateAccountPage.css */
+/* Import shared form styles */
+@import './LoginPage.css'; 
+
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    margin-top: 5px;
+    margin-bottom: 30px; /* Space above the submit button */
+}
+
+.checkbox-group input[type="checkbox"] {
+    /* Reset default input styles */
+    width: 20px; 
+    height: 20px;
+    margin-right: 10px;
+    /* Custom styling to match design */
+    appearance: none; /* Hide default browser checkbox */
+    border: 1px solid #6c25ff; /* Purple border */
+    border-radius: 4px;
+    cursor: pointer;
+    position: relative;
+    top: 0;
+    left: 0;
+}
+
+.checkbox-group input[type="checkbox"]:checked {
+    background-color: #6c25ff; /* Purple background when checked */
+}
+
+/* Optional: Add a checkmark graphic */
+.checkbox-group input[type="checkbox"]:checked::after {
+    content: '✓';
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.checkbox-group label {
+    /* Override absolute positioning from form-group label */
+    position: static; 
+    background-color: transparent;
+    font-size: 14px;
+    color: #555;
+    font-weight: normal;
+}

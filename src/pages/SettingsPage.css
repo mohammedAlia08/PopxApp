@@ -1,0 +1,56 @@
+/* 1. OUTER CONTAINER: Full screen layout and centering */
+.popx-settings-container {
+    min-height: 100vh; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; /* Vertically center the card */
+    background-color: #f8f8f8; /* Use a slight background color to contrast the white card */
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box; 
+    
+    /* !! IMPORTANT: The border-radius property from your prompt
+       SHOULD NOT BE HERE. It belongs on the inner element. */
+}
+
+/* 2. INNER CARD: Defines the visible, contained card */
+.popx-single-card {
+    width: 100%;
+    max-width: 400px; /* Mobile width constraint */
+    
+    /* THIS IS THE CARD DEFINITION */
+    background-color: white; 
+    border-radius: 12px; /* <-- Here is your rounded corner */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Add a visible shadow */
+    /* THIS IS THE CARD DEFINITION */
+    
+    max-height: 90vh; 
+    overflow-y: auto; 
+}
+.profile-pic {
+    /* Set the desired fixed size here */
+    width: 70px; /* Example: Slightly larger than default */
+    height: 70px; 
+    
+    /* Ensure it remains perfectly circular */
+    border-radius: 50%;
+    
+    /* Ensure the image scales correctly within the box */
+    object-fit: cover;
+    
+    margin-right: 15px; /* Spacing between the picture and the name/email */
+}.
+.list-icon {
+    /* Setting the width and height to 14px */
+    width: 14px; 
+    height: 14px;
+    
+    object-fit: contain; /* Ensures the icon doesn't distort */
+}
+
+/* Ensure the parent <h4> container still aligns them properly */
+.profile-list h4 {
+    display: flex;
+    align-items: center;
+    gap: 8px; /* Slightly reduced gap for a tight fit */
+}

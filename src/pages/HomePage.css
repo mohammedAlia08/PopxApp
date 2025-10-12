@@ -1,0 +1,110 @@
+/* src/pages/HomePage.css */
+
+/* Global container styling (can be moved to a shared CSS file later) */
+.popx-page-container {
+  display: flex;
+  justify-content: center;
+  min-height: 90vh; /* Full viewport height */
+  background-color: white; /* Light background as per screenshot */
+  padding: 20px;
+  box-sizing: border-box; /* Include padding in element's total width and height */
+  border-radius: 12px;
+  max-width: 400px;
+  align-items: center; 
+}
+
+.popx-content-wrapper {
+  width: 100%;
+  max-width: 300px; /* Adjust based on typical mobile width */
+  text-align: left; /* Align text to left as in screenshot */
+  padding: 20px;
+  box-sizing: border-box; 
+  align-items: center;
+  min-height: 100vh;
+  /* No specific card background for home page, content is direct */
+}
+
+.popx-logo-placeholder {
+  display: flex;
+  flex-wrap: wrap; /* Allows dots to wrap if needed, though they are usually fixed */
+  margin-bottom: 80px; /* Space above welcome text */
+  margin-left: 20px; /* Adjust if the dots need to be more centered or left-aligned */
+  /* This is a simple representation of the curved dots from the screenshot */
+  align-items: flex-end; /* Align dots to the bottom of their row */
+  height: 100px; /* Give some height for the dots to position */
+  position: relative;
+}
+
+.popx-logo-placeholder .dot {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background-color: #f7a700; /* Yellow color from screenshot */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  position: absolute;
+}
+
+/* Positioning for the dots to mimic the curve */
+.dot-1 { top: 0; left: 60px; }
+.dot-2 { top: 30px; left: 35px; }
+.dot-3 { top: 65px; left: 35px; }
+.dot-4 { top: 80px; left: 80px; }
+.dot-5 { top: 75px; left: 125px; }
+.dot-6 { top: 60px; left: 170px; }
+
+
+.popx-welcome-heading {
+  font-size: 32px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.popx-tagline {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 40px;
+  line-height: 1.5;
+}
+
+.popx-button-group {
+  display: flex;
+  flex-direction: column; /* Stack buttons vertically */
+  gap: 15px; /* Space between buttons */
+}
+
+.popx-button {
+  display: block; /* Make Link behave like a block-level button */
+  width: 100%;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 500;
+  text-decoration: none; /* Remove underline from Link */
+  transition: background-color 0.3s ease;
+}
+
+.popx-button.primary {
+  background-color: #6c25ff; /* Primary purple from screenshot */
+  color: white;
+}
+
+.popx-button.primary:hover {
+  background-color: #5a1cd1;
+}
+
+.popx-button.secondary {
+  background-color: #e6d8ff; /* Lighter purple from screenshot */
+  color: #6c25ff; /* Text color matching primary button */
+  border: 1px solid #6c25ff; /* Optional: add a border for definition */
+}
+
+.popx-button.secondary:hover {
+  background-color: #d0baff;
+}

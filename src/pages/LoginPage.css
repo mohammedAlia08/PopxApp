@@ -1,0 +1,69 @@
+
+.login-page .popx-content-wrapper,
+.create-account-page .popx-content-wrapper {
+    /* Align content to bottom for screens 2 & 3 as seen in images */
+    align-self: flex-end; 
+    padding-bottom: 50px; 
+    height: 100vh; /* Make wrapper full height to push content down */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* Push content to the bottom */
+}
+
+.popx-form-heading {
+    font-size: 32px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.popx-form-subheading {
+    font-size: 14px;
+    color: #999;
+    margin-bottom: 40px;
+}
+
+.popx-form {
+    width: 100%;
+}
+
+.form-group {
+    margin-bottom: 25px;
+    position: relative; /* Used for focusing border effects */
+}
+
+.form-group label {
+    display: block;
+    font-size: 10px; /* Small label text */
+    font-weight: 500;
+    color: #6c25ff; /* Purple color for focused label */
+    background-color: white;
+    padding: 0 5px;
+    position: absolute;
+    top: -5px; /* Position above the input field */
+    left: 10px;
+    z-index: 10;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 15px 15px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s ease;
+    box-sizing: border-box;
+}
+
+.form-group input:focus {
+    border-color: #6c25ff; /* Highlight border on focus */
+}
+
+/* Make the button fill the width */
+.popx-button.full-width {
+    margin-top: 30px;
+}
+
+/* --- END GENERAL FORM STYLES --- */
